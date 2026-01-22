@@ -1,0 +1,160 @@
+
+main{margin-left:30px;}
+.menuu  
+{
+    display: flex;  
+    justify-content:center;
+}
+.menuu ul 
+{
+    display:flex;
+ 
+    text-align:center;
+  margin-bottom: 50px;
+}
+.menuu ul li 
+{
+    padding-left:30px;
+    margin:10px; 
+    padding:10px; 
+    list-style-type: none;
+   
+    font-size:1.5rem ;
+    font-weight: bold;
+    background-color: rgb(91,91,91); 
+    border-radius: 10px;
+    text-decoration: none;
+}
+.menuu ul li a
+{
+    color:white ;
+text-decoration: none;
+}
+.fiche
+{
+   
+    width:80%;
+    background-color:gainsboro;
+    margin:auto;
+
+}
+.rangée1
+{
+    background-color: black;
+    width:100%;
+}
+#DOPAMINE, #OCYTOCINE, #SÉROTONINE ,#ENDORPHINES
+{
+    
+color:white;
+text-align:center;
+padding-top:10px;
+padding-bottom:10px;
+margin: 0;
+}
+.rangée2
+{
+    display:flex;
+
+}
+.section1,.section2,.section3
+{
+    flex:1;  /* répartit l'espace également entre les sections */
+    border: solid black; 
+}
+
+.section1 h3
+{
+    padding:5px;
+    color:white;
+    background-color: darkblue;
+    margin-top: 0px;
+    text-align:center;
+   
+}
+.section1 p,.section2 p,.section3 p
+{
+    padding:5px; 
+}
+.section2 h3
+{
+    padding:5px;
+    color:white;
+    background-color: blue;
+    margin-top: 0px;
+    text-align:center;
+}
+.section3 h3
+{
+    padding:5px;
+    color:white;
+    background-color: dodgerblue;
+    margin-top: 0px;
+    text-align:center;
+}
+.rangée3
+{
+    display:flex;
+}
+.box1, .box2
+{
+    border: solid black; 
+}
+.box1 p,.box2 p
+{
+    padding:5px; 
+}
+.box1
+{
+    width:40%;
+
+}
+.box1 h3
+{
+    text-align: center;
+    margin-top: 0px;
+    padding:5px; 
+    color:white;
+    background-color: brown; 
+}
+.box2
+{
+    width:60%;
+
+}
+.box2 h3
+{
+    margin-top: 0px;
+    padding:5px; 
+    color:white;
+    text-align: center;
+    background-color: burlywood; 
+}
+.rangée4
+{
+    display:flex;
+}
+.sous-section1, .sous-section2{width:50%;
+    border: solid black; }
+
+
+.sous-section1 p,.sous-section2 p{ padding:5px; } 
+.sous-section1 h3
+{
+    color:white;
+    background-color: green;
+    margin-top:0px;
+    padding:5px; 
+    text-align:center;
+}
+.sous-section2 h3 {
+    color: white;
+    background-color: red;
+    margin-top: 0;
+    padding: 5px;
+    text-align:center;
+}
+.espace
+{
+    height: 50px;
+}
